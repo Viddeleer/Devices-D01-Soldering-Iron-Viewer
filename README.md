@@ -8,3 +8,6 @@ Unfortunately, the camera resolution is rather low (480x480) and heavily JPEG co
 There seem no settings available to set them to better quality. This viewer tries to improve the image using several image processing filters.
 
 See the Releases section to download the software.
+
+Legal:
+Free for non-commercial use. Use at your own risk, the author is not responsible for any damages that may arise from using this software.
