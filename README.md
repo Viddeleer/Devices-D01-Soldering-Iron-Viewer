@@ -6,3 +6,5 @@ Hence I wrote this program so the Soldering Iron live view can also be viewed on
 
 Unfortunately, the camera resolution is rather low (480x480) and heavily JPEG compressed by the firmware.
 There seem no settings available to set them to better quality. This viewer tries to improve the image using several image processing filters.
+
+See the Releases section to download the software.
