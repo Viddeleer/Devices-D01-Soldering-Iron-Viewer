@@ -5,6 +5,7 @@
 The D01 is supplied with the XiView Pro mobile application for Android and iOS. This independent Windows viewer allows the camera footage to be displayed on a larger laptop or desktop monitor, making it more convenient to inspect small electronic components and solder joints.
 
 The D01 Visual Soldering Iron was available through Kickstarter, see the project page: 
+
 https://www.kickstarter.com/projects/832251555/d01-visual-soldering-iron-see-clearly-solder-precisely/description 
 
 ![D01 Soldering Iron Viewer screenshot](images/D01ScreenCapture.PNG)
